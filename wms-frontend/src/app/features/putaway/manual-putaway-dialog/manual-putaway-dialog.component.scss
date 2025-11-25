@@ -1,3 +1,39 @@
+// Clean & Professional Dialog Styling
+$primary-color: var(--mat-sys-primary);
+$on-surface: var(--mat-sys-on-surface);
+$outline-variant: var(--mat-sys-outline-variant);
+
+// Header
+.clean-header {
+  display: flex !important;
+  align-items: center;
+  gap: 12px;
+  margin: 0 !important;
+  padding: 16px 24px !important;
+  border-bottom: 1px solid $outline-variant;
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: $on-surface;
+
+  .header-icon {
+    color: $primary-color;
+    width: 24px;
+    height: 24px;
+    font-size: 24px;
+  }
+}
+
+// Content
+.clean-content {
+  padding: 20px 24px !important;
+  min-width: 500px;
+  max-height: 70vh;
+}
+
+.putaway-form {
+  padding-top: 8px;
+}
+
 .spinner-container {
     display: flex;
     justify-content: center;
@@ -7,10 +43,55 @@
 
 mat-form-field {
     width: 100%;
-    min-width: 400px;
 }
 
-.mat-mdc-dialog-actions {
-    padding: 1rem 1.5rem;
-    border-top: 1px solid var(--mat-sys-outline-variant);
+.search-icon {
+    margin-right: 8px;
+    color: var(--mat-sys-on-surface-variant);
 }
+
+.option-content {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.option-icon {
+    font-size: 18px;
+    width: 18px;
+    height: 18px;
+    color: var(--mat-sys-on-surface-variant);
+}
+
+// Autocomplete Panel Override - Global styles (works with ViewEncapsulation.None)
+.putaway-panel {
+    max-height: 280px !important; // Limit height
+    overflow-y: auto !important;
+    
+    .mat-mdc-option {
+        min-height: 44px !important;
+        font-size: 0.9rem !important;
+        padding: 0 16px !important;
+    }
+}
+
+// Actions
+.clean-actions {
+  padding: 12px 24px !important;
+  border-top: 1px solid $outline-variant;
+  background-color: var(--mat-sys-surface-container-lowest);
+  gap: 12px;
+  margin-bottom: 0;
+
+  button {
+    height: 36px;
+    border-radius: 6px;
+    padding: 0 16px;
+    font-weight: 500;
+    
+    .btn-icon {
+        margin-right: 8px;
+    }
+  }
+}
+
