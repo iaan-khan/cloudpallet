@@ -156,7 +156,3 @@ Authentication is handled via JWT, and authorization is managed by policies. The
   - **`Finance`**: Can access billing, generate invoices, manage rates, and view related reports, but cannot perform warehouse operations.
 
 These policies are enforced at the API controller level using `[Authorize(Policy = "...")]` attributes and are checked within CQRS handlers for fine-grained control. The frontend UI should also use these roles to hide or disable links and features (e.g., a "Billing" tab only visible to the `Finance` role).
-
-## Video Demo
-
-[![Watch the demo on LinkedIn!](https://media.licdn.com/dms/image/v2/D5622AQELbK5QRi_hPA/feedshare-shrink_2048_1536/B56Zn5U9mMI0Aw-/0/1760824648838?e=1764806400&v=beta&t=ZgdtPJWpWLcezEnDhKbzEIAG94f_Klft4mBZCQDY4ag)](https://www.linkedin.com/feed/update/urn:li:ugcPost:7388265305703292928/)
